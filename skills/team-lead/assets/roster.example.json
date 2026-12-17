@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "accounts": {
+    "example-account-a": {
+      "active": true
+    },
+    "example-account-a2": {
+      "active": true
+    },
+    "example-account-b": {
+      "active": true
+    },
+    "example-spare": {
+      "active": false
+    }
+  },
+  "families": {
+    "family-a": [
+      "example-model-a"
+    ],
+    "family-b": [
+      "example-model-b"
+    ]
+  },
+  "profiles": {
+    "a-main": {
+      "accounts": [
+        "example-account-a",
+        "example-account-a2"
+      ],
+      "model": "example-model-a",
+      "options": {
+        "reasoningEffort": "high"
+      },
+      "roles": {
+        "worker": 1,
+        "reviewer": 3,
+        "research": 1
+      },
+      "aliases": [
+        "가람"
+      ]
+    },
+    "b-work": {
+      "account": "example-account-b",
+      "model": "example-model-b",
+      "options": {
+        "effort": "high"
+      },
+      "roles": {
+        "worker": 2,
+        "research": 2
+      },
+      "aliases": [
+        "나래",
+        "나레"
+      ],
+      "description": "구현에 사용하는 프로필"
+    },
+    "b-review": {
+      "account": "example-account-b",
+      "model": "example-model-b",
+      "options": {
+        "effort": "max"
+      },
+      "roles": {
+        "reviewer": 1
+      },
+      "aliases": [
+        "나래",
+        "나레",
+        "설계위원"
+      ],
+      "description": "설계 자문과 독립 검토에 사용하는 프로필"
+    },
+    "b-spare": {
+      "account": "example-spare",
+      "model": "example-model-b",
+      "options": {
+        "effort": "max"
+      },
+      "roles": {
+        "reviewer": 2
+      },
+      "aliases": [
+        "나래",
+        "나레",
+        "예비 나래"
+      ]
+    }
+  }
+}

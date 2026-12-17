@@ -1,0 +1,6 @@
+# Decide with a council
+
+1. State the decision and acceptance criteria. Give the same question and sources to two fresh peers by default. Select the requested members and prefer different model families. When the council judges a proposal that already has an author, pass each author's model with `--writer-model`, the Lead's included, so the open seats go to other families first. Dispatch independent opinions concurrently. Instruct each peer to inspect and report without editing.
+2. Request each recommendation and one condition that would change it. Where proposals differ, identify the observation or product choice that would actually change the result. Check that evidence or send the specific objection back anonymously. Stop when another round would add no decision-relevant information.
+3. Deliver one recommendation with its rationale and consequential dissent. If the user asked for agreement, show the same final proposal to the required members and identify who endorsed it. Missing responses and majority votes do not establish unanimity.
+4. For design only, end at the decision. Write a design file when the user requested it. If implementation follows, carry the criteria into the Lead's own edit or into a team assignment. A design endorsement covers that decision and version.
